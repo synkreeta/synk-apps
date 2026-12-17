@@ -4,11 +4,11 @@
                      "id":  "synkhub",
                      "name":  "SynkHub",
                      "description":  "Launcher for Synk apps",
-                     "version":  "0.1.0",
-                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkhub-v0.1.0/SynkHub.exe",
-                     "sha256":  "e26424054380e1213b44aa6a5e3a35a1b3b5a29f48c60896878e95ddf2a389be",
-                     "size":  4672512,
-                     "notes":  "First release"
+                     "version":  "0.2.0",
+                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkhub-v0.2.0/SynkHub.exe",
+                     "sha256":  "ce7d75a4cb571b067b1a9809c26685f07b3d1e7a3f1c66ac9a432bbecf8e8899",
+                     "size":  4839936,
+                     "notes":  "New look: animated blue light background, new logo and icon, dark theme only. Apps removed from the list can be installed again from GitHub. Lower CPU use."
                  },
                  {
                      "id":  "synkref",
