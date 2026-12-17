@@ -1,0 +1,14 @@
+{
+    "apps":  [
+                 {
+                     "id":  "synkref",
+                     "name":  "SynkRef",
+                     "description":  "Reference board",
+                     "version":  "0.1.0",
+                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkref-v0.1.0/SynkRef.exe",
+                     "sha256":  "0cad5a552d80ed34518818967f4188da8ea9fcdfa7d5ae10c4215e37dd1e502a",
+                     "size":  5763072,
+                     "notes":  "First release"
+                 }
+             ]
+}
