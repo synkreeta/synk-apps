@@ -14,11 +14,11 @@
                      "id":  "synkref",
                      "name":  "SynkRef",
                      "description":  "Reference board",
-                     "version":  "0.1.0",
-                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkref-v0.1.0/SynkRef.exe",
-                     "sha256":  "0cad5a552d80ed34518818967f4188da8ea9fcdfa7d5ae10c4215e37dd1e502a",
-                     "size":  5763072,
-                     "notes":  "First release"
+                     "version":  "0.1.1",
+                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkref-v0.1.1/SynkRef.exe",
+                     "sha256":  "0a002132635043797d84a86a428bc0db5335c219f8dc2afd664afad82f7b0861",
+                     "size":  5769216,
+                     "notes":  ".sref files open in SynkRef wherever SynkHub installed it"
                  }
              ]
 }
