@@ -1,6 +1,16 @@
 {
     "apps":  [
                  {
+                     "id":  "synkdiff",
+                     "name":  "SynkDiff",
+                     "description":  "Before / after image comparer",
+                     "version":  "0.1.0",
+                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkdiff-v0.1.0/SynkDiff.exe",
+                     "sha256":  "8b149d17df928efde225d16b4b74904359bf3c088bdf805048aa7fd0156c7a78",
+                     "size":  6290432,
+                     "notes":  "First release: wipe, side by side, toggle, onion skin and difference modes; channels, eyedropper, drag and drop into A or B."
+                 },
+                 {
                      "id":  "synkhub",
                      "name":  "SynkHub",
                      "description":  "Launcher for Synk apps",
