@@ -34,11 +34,11 @@
                      "id":  "synkref",
                      "name":  "SynkRef",
                      "description":  "Reference board",
-                     "version":  "0.1.4",
-                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkref-v0.1.4/SynkRef.exe",
-                     "sha256":  "7f9cad343dc317cb6af63730b7bd099a6d390d1a579fb50f20d979c86a3165e1",
-                     "size":  5787648,
-                     "notes":  "File dialogs (open, save as, add images) and error messages now open above the board even when it is pinned on top."
+                     "version":  "0.1.5",
+                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkref-v0.1.5/SynkRef.exe",
+                     "sha256":  "722276c3575dadecab0e802e71c644b4601ea5455f5d6188abe1169f601cff8c",
+                     "size":  5816320,
+                     "notes":  "Boards linked to a folder: SynkPipe\u0027s \u0027Board in SynkRef\u0027 opens the asset\u0027s reference board, and new pictures in images/references land on it by themselves."
                  }
              ]
 }
