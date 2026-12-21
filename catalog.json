@@ -34,11 +34,11 @@
                      "id":  "synkref",
                      "name":  "SynkRef",
                      "description":  "Reference board",
-                     "version":  "0.1.2",
-                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkref-v0.1.2/SynkRef.exe",
-                     "sha256":  "ca0a4d6008d3d7b4c777e39b5eea5d64b8c10e851a6481b4929148a5fbc450cd",
-                     "size":  5787648,
-                     "notes":  "Compare in SynkDiff: select two pictures, right-click, and they open side by side in SynkDiff (left one is A)."
+                     "version":  "0.1.3",
+                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkref-v0.1.3/SynkRef.exe",
+                     "sha256":  "8fc81286c2920fd6c79e432b1a76071ecc672397f2fa0f0f2fe9cf882049d8c2",
+                     "size":  5787136,
+                     "notes":  "Always on top: the title bar now shows when the pointer is over the window, not only after a click."
                  }
              ]
 }
