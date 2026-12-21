@@ -24,11 +24,11 @@
                      "id":  "synkpipe",
                      "name":  "SynkPipe",
                      "description":  "Prop and weapon pipeline tracker",
-                     "version":  "0.1.0",
-                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkpipe-v0.1.0/SynkPipe.exe",
-                     "sha256":  "e5d76692626a03db54c3dcb669c19e52af93efe42cde7ef523747ec64dc10659",
-                     "size":  6930432,
-                     "notes":  "First version: asset cards with stages read from your folders, checklist, notes with pictures, references, stage timer, deadlines, statistics, polycount and texture sets, zip, portfolio page, cleanup. Opens .blend in the Blender that saved it and UV meshes in RizomUV."
+                     "version":  "0.1.1",
+                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkpipe-v0.1.1/SynkPipe.exe",
+                     "sha256":  "424a524a31763694541a9910eeba58679d1260bec656eed74235070ed1ea49b1",
+                     "size":  6934016,
+                     "notes":  "References: \u0027Board in SynkRef\u0027 opens a SynkRef board made from images/references that picks up new pictures by itself (needs SynkRef 0.1.5)."
                  },
                  {
                      "id":  "synkref",
