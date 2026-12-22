@@ -34,11 +34,11 @@
                      "id":  "synkref",
                      "name":  "SynkRef",
                      "description":  "Reference board",
-                     "version":  "0.1.5",
-                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkref-v0.1.5/SynkRef.exe",
-                     "sha256":  "722276c3575dadecab0e802e71c644b4601ea5455f5d6188abe1169f601cff8c",
-                     "size":  5816320,
-                     "notes":  "Boards linked to a folder: SynkPipe\u0027s \u0027Board in SynkRef\u0027 opens the asset\u0027s reference board, and new pictures in images/references land on it by themselves."
+                     "version":  "0.1.6",
+                     "url":  "https://github.com/synkreeta/synk-apps/releases/download/synkref-v0.1.6/SynkRef.exe",
+                     "sha256":  "18bf6fae547d22228b2365aac04cae44a1484d0eb7d5bfeefe34e8a33894a77f",
+                     "size":  5816832,
+                     "notes":  "Fix: after resizing the window from an edge, clicks and middle-button panning on the board stopped working."
                  }
              ]
 }
